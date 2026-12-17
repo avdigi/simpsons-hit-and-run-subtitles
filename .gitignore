@@ -9,6 +9,9 @@
 !/tools/
 !/third-party/
 !/data/
+!/docs/
+/docs/*
+!/docs/subtitles-in-action.png
 !/package/
 
 /data/*

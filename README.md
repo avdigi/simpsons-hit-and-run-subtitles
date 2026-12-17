@@ -1,5 +1,7 @@
 # The Simpsons: Hit & Run English Subtitles
 
+![Krusty speaks in the Buzz Cola cutscene with English subtitles displayed by the mod.](docs/subtitles-in-action.png)
+
 An unofficial accessibility mod for the 32-bit Windows PC edition of *The Simpsons: Hit & Run*. It adds English captions during gameplay and story movies. You need your own installed copy of the game with the original English audio.
 
 ## Download and install
