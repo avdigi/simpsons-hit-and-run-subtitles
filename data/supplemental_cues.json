@@ -1,0 +1,246 @@
+{
+  "status": "ASR-assisted supplemental captions; uncertain words marked; timing needs in-game listening review",
+  "cues": {
+    "gag_s_f1": [
+      [
+        0,
+        1.2,
+        "Ned Flanders: Well, hiya, Homer!"
+      ],
+      [
+        1.6,
+        4.85,
+        "Ned Flanders: You know, would you mind returning my patio furniture before next spring?"
+      ],
+      [
+        4.95,
+        7,
+        "Homer: Can it, Flanders. I’m not in the mood to chat."
+      ],
+      [
+        7,
+        8.47,
+        "Ned Flanders: Okily-dokily-doo!"
+      ]
+    ],
+    "gag_ralf": [
+      [
+        5.9,
+        8,
+        "Ralph: My pee came out!"
+      ]
+    ],
+    "gag_sc_2": [
+      [
+        6.1,
+        8.3,
+        "Ralph: My pee came out!"
+      ]
+    ],
+    "gag_sc_4": [
+      [
+        3.9,
+        6.7,
+        "Willie: I'll cobble your mockers!"
+      ]
+    ],
+    "ob_gag_ralph_ufo2": [
+      [
+        4,
+        7,
+        "Ralph: Whee! I'm a little birdie!"
+      ]
+    ],
+    "gag_will": [
+      [
+        9.3,
+        11.2,
+        "Willie: [unclear speech]"
+      ]
+    ],
+    "gag_tv_02": [
+      [
+        0,
+        4,
+        "Kent Brockman: Who's writing this crap? Have him fired!"
+      ]
+    ],
+    "ghost_playground": [
+      [
+        0,
+        8,
+        "[ghostly laughter]"
+      ]
+    ],
+    "ghost_playground_02": [
+      [
+        0,
+        4,
+        "[indistinct ghostly voices]"
+      ],
+      [
+        4.65,
+        6.7,
+        "[screaming]"
+      ],
+      [
+        6.8,
+        8,
+        "[laughter]"
+      ],
+      [
+        9.2,
+        11.3,
+        "Ralph: I ate a thumbtack!"
+      ],
+      [
+        12.75,
+        13.4,
+        "[laughter]"
+      ]
+    ],
+    "ghost_playground_03": [
+      [
+        0,
+        2.6,
+        "[overlapping ghostly voices]"
+      ],
+      [
+        2.6,
+        5.5,
+        "I don't like you!"
+      ],
+      [
+        5.6,
+        7.1,
+        "Kearney: Stop touching me!"
+      ],
+      [
+        7.1,
+        9.2,
+        "Milhouse: I'm telling Weekend Dad!"
+      ],
+      [
+        11.4,
+        12.9,
+        "[ghostly voice] Ow! My hair[unclear]!"
+      ],
+      [
+        12.95,
+        14.35,
+        "You better run!"
+      ],
+      [
+        15.1,
+        16.3,
+        "Dolph: You're dead meat!"
+      ]
+    ],
+    "ghost_playground_04": [
+      [
+        0,
+        2.7,
+        "Is this because I'm not popular?"
+      ],
+      [
+        4.5,
+        6.5,
+        "Nelson: You're an octowussy!"
+      ],
+      [
+        8.9,
+        10.4,
+        "Ralph: I ate a thumbtack!"
+      ],
+      [
+        10.5,
+        12.6,
+        "Now I have cooties!"
+      ],
+      [
+        14.8,
+        16.9,
+        "Is this because I'm not popular?"
+      ],
+      [
+        18.75,
+        20.6,
+        "Nelson: You're an octowussy!"
+      ],
+      [
+        23.1,
+        24.6,
+        "Ralph: I ate a thumbtack!"
+      ],
+      [
+        25,
+        26.7,
+        "Now I have cooties!"
+      ]
+    ],
+    "gag_s_f2": [
+      [
+        0,
+        1.2,
+        "Ned Flanders: Well, hiya, Homer!"
+      ],
+      [
+        1.6,
+        4.85,
+        "Ned Flanders: You know, would you mind returning my patio furniture before next spring?"
+      ],
+      [
+        4.95,
+        7,
+        "Homer: Can it, Flanders. I’m not in the mood to chat."
+      ],
+      [
+        7,
+        8.47,
+        "Ned Flanders: Okily-dokily-doo!"
+      ]
+    ],
+    "gag_k_n1": [
+      [
+        4.25,
+        8.32,
+        "Milhouse Van Houten: Ooh! I swallowed my retainer!"
+      ]
+    ],
+    "gag_buly": [
+      [
+        4.16,
+        5.9,
+        "Milhouse Van Houten: I feel barfy!"
+      ]
+    ],
+    "gag_mol2a": [
+      [
+        0.05,
+        3.43,
+        "Hans Moleman: I see a bright light. Is that heaven?"
+      ]
+    ],
+    "gag_mol2b": [
+      [
+        0.46,
+        1.82,
+        "Hans Moleman: Now I'm blind!"
+      ]
+    ],
+    "gag_lvl6_dump_05": [
+      [
+        0.37,
+        2.89,
+        "Barney Gumble: I'm drowning in garbage water!"
+      ]
+    ],
+    "gag_s2": [
+      [
+        0.86,
+        11.1,
+        "Grampa: [snores]"
+      ]
+    ]
+  }
+}

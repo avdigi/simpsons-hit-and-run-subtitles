@@ -40,11 +40,11 @@ def extra_tracks(catalog):
     prefixes={'fe_gag_grandpa':'Grampa','fe_gag_nick':'Dr. Nick','fe_gag_snake':'Snake','fe_gag_moleman':'Hans Moleman',
     'ad_gag_otto_playing_slot_cars':'Otto','ad_gag_willie_chases_after_pig':'Willie','dmv_gag_willie_chaes_after_pig':'Willie','dmv_gag_willie_chaes_afterpig':'Willie',
     'gag_s1':'Grampa','gag_s3':'Grampa','gag_s4':'Grampa','gag_s5':'Grampa','gag_jasp_01':'Jasper','gag_jasp_02':'Jasper','gag_jasp_03':'Jasper',
-    'gag_k_k1':'Kearney','gag_k_m1':'Milhouse','gag_k_n1':'Squeaky-Voiced Teen','gag_k_n2':'Nelson','gag_k_sr':'Ralph',
-    'gag_buly':'Kearney','gag_alm2':'Alarm','gag_will':'Willie','gag_tv':'Kent Brockman','gag_tv_02':'Kent Brockman','gag_tv_03':'Kent Brockman','gag_tv_04':'Kent Brockman'}
+    'gag_k_k1':'Krusty','gag_k_m1':'Milhouse','gag_k_sr':'Hans Moleman',
+    'gag_alm2':'Alarm','gag_will':'Willie','gag_tv':'Kent Brockman','gag_tv_02':'Kent Brockman','gag_tv_03':'Kent Brockman','gag_tv_04':'Kent Brockman'}
     # Extra gag files reuse some transcript lines, under unrelated asset names.
     aliases={f'gag_lvl2_dump_0{i}':f'w_doorbell_oto_seaside0{j}' for i,j in [(1,1),(2,2),(3,3),(4,4),(5,6),(6,5)]}
-    aliases.update({f'gag_lvl6_dump_0{i}':f'w_doorbell_brn_dumpster0{j}' for i,j in [(1,1),(2,2),(3,3),(4,4),(5,4),(6,5)]})
+    aliases.update({f'gag_lvl6_dump_0{i}':f'w_doorbell_brn_dumpster0{j}' for i,j in [(1,1),(2,2),(3,3),(4,4),(6,5)]})
     aliases.update({f'gag_shel_0{i}':f'w_doorbell_{ch}_shelter0{j}' for i,ch,j in [(1,'rod',1),(2,'rod',2),(3,'todd',1),(4,'todd',2),(5,'todd',3),(6,'todd',4)]})
     labels.update({'gag_k_n2':'Nelson: [grunts] Ha-ha!', 'gag_ralf':'Ralph: My pee came out!', 'gag_sc_2':'Ralph: My pee came out!',
       'gag_burn':'[shouts indistinctly] [grunts]', 'sh_gag_grampa_sleeps':'Grampa: [snores]', 'sh_gag_grampa_sleeps2':'Grampa: [snores]',

@@ -17,6 +17,7 @@
 /data/*
 !/data/TEST-RESULTS.md
 !/data/verification.json
+!/data/supplemental_cues.json
 
 /package/*
 !/package/Subtitles/

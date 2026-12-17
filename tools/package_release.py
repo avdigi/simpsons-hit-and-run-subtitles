@@ -27,6 +27,7 @@ def main():
     args = parser.parse_args()
     files = {name: ROOT / "package" / name for name in RUNTIME_FILES}
     files["README.md"] = ROOT / "README.md"
+    files["docs/subtitles-in-action.png"] = ROOT / "docs/subtitles-in-action.png"
     files.update({f"third-party/{name}": ROOT / "third-party" / name for name in NOTICES})
     for source in files.values():
         if not source.is_file() or source.stat().st_size == 0:

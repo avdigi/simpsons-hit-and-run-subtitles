@@ -6,7 +6,7 @@ An unofficial accessibility mod for the 32-bit Windows PC edition of *The Simpso
 
 ## Download and install
 
-1. Download `hit-and-run-subtitles-v0.1.0-preview.zip` from the repository's **Releases** tab, under **Assets**.
+1. Download `hit-and-run-subtitles-v0.1.1-preview.zip` from the repository's **Releases** tab, under **Assets**.
 2. Close the game. Find the folder containing `Simpsons.exe`. If it already has a `d3d8.dll` or `Subtitles` folder, move those files to a backup before installing. This mod needs its own `d3d8.dll` and may conflict with other graphics wrappers or mods that use the same file.
 3. Extract the ZIP and copy `d3d8.dll` and the entire `Subtitles` folder next to `Simpsons.exe`.
 4. Launch the game. Captions start enabled. Press **F10** while the game has focus to toggle them. To disable them on every launch, set `Enabled=0` in `Subtitles/settings.ini`.
@@ -34,7 +34,7 @@ Install [LLVM-MinGW](https://github.com/mstorsjo/llvm-mingw) and put its `bin` d
 
 ```sh
 ./tools/build.sh
-python3 tools/package_release.py dist/hit-and-run-subtitles-v0.1.0-preview.zip
+python3 tools/package_release.py dist/hit-and-run-subtitles-v0.1.1-preview.zip
 ```
 
 The ZIP uses the checked-in subtitle tables and audio fingerprints. This build needs no game files. The runtime needs no Python or network connection.

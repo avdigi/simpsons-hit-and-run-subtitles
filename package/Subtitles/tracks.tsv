@@ -3902,14 +3902,15 @@ nis__sound__nis__fe_homer_gag	24000	384001	1	supplemental caption; review requir
 nis__sound__nis__fe_homer_scratch	24000	61662	1	supplemental caption; review required
 nis__sound__nis__fe_homer_stretch	24000	96096	1	supplemental caption; review required
 nis__sound__nis__gag_beem	24000	160898	1	supplemental caption; review required
-nis__sound__nis__gag_buly	24000	150187	1	matched supplied transcript; supplemental timing
+nis__sound__nis__gag_buly	24000	150187	1	ASR-assisted supplemental captions; uncertain words marked; timing needs in-game listening review
 nis__sound__nis__gag_k_k1	24000	212501	1	machine transcript; review required
 nis__sound__nis__gag_k_m1	24000	88089	1	machine transcript; review required
-nis__sound__nis__gag_k_n1	24000	327681	1	matched supplied transcript; supplemental timing
+nis__sound__nis__gag_k_n1	24000	327681	1	ASR-assisted supplemental captions; uncertain words marked; timing needs in-game listening review
 nis__sound__nis__gag_k_n2	24000	50560	1	supplemental caption; review required
 nis__sound__nis__gag_k_sr	24000	329728	1	matched supplied transcript; supplemental timing
 nis__sound__nis__gag_ralf	24000	253952	1	ASR-assisted supplemental captions; uncertain words marked; timing needs in-game listening review
 nis__sound__nis__gag_s1	24000	163841	1	machine transcript; review required
+nis__sound__nis__gag_s2	24000	302603	1	ASR-assisted supplemental captions; uncertain words marked; timing needs in-game listening review
 nis__sound__nis__gag_s3	24000	111317	1	machine transcript; review required
 nis__sound__nis__gag_s4	24000	184320	1	machine transcript; review required
 nis__sound__nis__gag_s5	24000	66001	1	machine transcript; review required
@@ -3932,7 +3933,7 @@ soundfx__sound__soundfx__gameplay__busted_halloween	24000	93763	1	supplemental c
 soundfx__sound__soundfx__interactive_props__gag_alm2	24000	236945	1	machine transcript; review required
 soundfx__sound__soundfx__interactive_props__gag_bed	24000	126526	1	supplemental caption; review required
 soundfx__sound__soundfx__interactive_props__gag_beem	24000	160898	1	supplemental caption; review required
-soundfx__sound__soundfx__interactive_props__gag_buly	24000	179952	1	machine transcript; review required
+soundfx__sound__soundfx__interactive_props__gag_buly	24000	179952	1	ASR-assisted supplemental captions; uncertain words marked; timing needs in-game listening review
 soundfx__sound__soundfx__interactive_props__gag_burn	24000	161762	1	supplemental caption; review required
 soundfx__sound__soundfx__interactive_props__gag_jasp_01	24000	70218	1	machine transcript; review required
 soundfx__sound__soundfx__interactive_props__gag_jasp_02	24000	72307	1	machine transcript; review required
@@ -3947,11 +3948,11 @@ soundfx__sound__soundfx__interactive_props__gag_lvl6_dump_01	24000	60187	1	reuse
 soundfx__sound__soundfx__interactive_props__gag_lvl6_dump_02	24000	101632	1	reused supplied transcript; timing estimated
 soundfx__sound__soundfx__interactive_props__gag_lvl6_dump_03	24000	147968	1	reused supplied transcript; timing estimated
 soundfx__sound__soundfx__interactive_props__gag_lvl6_dump_04	24000	108800	1	reused supplied transcript; timing estimated
-soundfx__sound__soundfx__interactive_props__gag_lvl6_dump_05	24000	91648	1	reused supplied transcript; timing estimated
+soundfx__sound__soundfx__interactive_props__gag_lvl6_dump_05	24000	91648	1	ASR-assisted supplemental captions; uncertain words marked; timing needs in-game listening review
 soundfx__sound__soundfx__interactive_props__gag_lvl6_dump_06	24000	117029	1	reused supplied transcript; timing estimated
 soundfx__sound__soundfx__interactive_props__gag_mol2	24000	55936	1	matched supplied transcript; supplemental timing
-soundfx__sound__soundfx__interactive_props__gag_mol2a	24000	95282	1	machine transcript; review required
-soundfx__sound__soundfx__interactive_props__gag_mol2b	24000	74475	1	machine transcript; review required
+soundfx__sound__soundfx__interactive_props__gag_mol2a	24000	95282	1	ASR-assisted supplemental captions; uncertain words marked; timing needs in-game listening review
+soundfx__sound__soundfx__interactive_props__gag_mol2b	24000	74475	1	ASR-assisted supplemental captions; uncertain words marked; timing needs in-game listening review
 soundfx__sound__soundfx__interactive_props__gag_pig_01	24000	34022	1	supplemental caption; review required
 soundfx__sound__soundfx__interactive_props__gag_pig_02	24000	25990	1	supplemental caption; review required
 soundfx__sound__soundfx__interactive_props__gag_pig_03	24000	50565	1	supplemental caption; review required
